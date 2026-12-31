@@ -2,8 +2,6 @@
 
 A Python prototype for coordinating multiple DJI Tello drones while recording and tracking a subject. The application provides a Pygame-based map interface for drawing each drone's route, subject location and real-time flight status, then combines path planning, YOLO person detection and collision avoidance during flight.
 
-![Example planned path](images/pathPlanned2.png)
-
 ## Features
 
 - Interactive Pygame map for defining a route for each drone
